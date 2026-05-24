@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mystical_bg_image">
+
+    <!-- затемнение -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" />
+
+    <!-- анимация -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/starAnimation"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:lottie_rawRes="@raw/stars"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:alpha="0.3" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Заголовок -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Шёпот Таро"
+                android:textSize="34sp"
+                android:textColor="#C9A03D"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="8dp"
+                android:letterSpacing="0.1" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="~ whisper of fate ~"
+                android:textSize="12sp"
+                android:textColor="#E8D5A3"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="serif" />
+
+            <TextView
+                android:id="@+id/userGreeting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✨ Добро пожаловать, путница! ✨"
+                android:textSize="14sp"
+                android:textColor="#E8D5A3"
+                android:layout_marginBottom="25dp"
+                android:fontFamily="serif" />
+
+            <View
+                android:layout_width="60dp"
+                android:layout_height="2dp"
+                android:background="#C9A03D"
+                android:layout_marginBottom="25dp" />
+
+            <!-- Поле ввода -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="25dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:boxStrokeColor="#C9A03D"
+                app:boxStrokeWidth="2dp"
+                app:hintTextColor="#C9A03D"
+                app:boxBackgroundColor="#2D235C"
+                app:boxBackgroundMode="filled">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/questionInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Введите ваш вопрос..."
+                    android:textColor="#C1AEED"
+                    android:textColorHint="#C9A03D"
+                    android:textSize="16sp"
+                    android:minLines="2" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- КНОПКИ -->
+
+            <Button
+                android:id="@+id/btnClassicSpread"
+                style="@style/MenuButtonStyle"
+                android:text="КЛАССИЧЕСКИЙ РАСКЛАД"
+                />
+
+            <Button
+                android:id="@+id/btnLoveSpread"
+                style="@style/MenuButtonStyle"
+                android:text="РАСКЛАД НА ОТНОШЕНИЯ"
+                 />
+
+            <Button
+                android:id="@+id/btnDailyCard"
+                style="@style/MenuButtonStyle"
+                android:text="КАРТА ДНЯ"
+                />
+
+            <Button
+                android:id="@+id/btnAnswerQuestion"
+                style="@style/MenuButtonStyle"
+                android:text="ОТВЕТ НА ВОПРОС"
+                />
+
+            <Button
+                android:id="@+id/btnHistory"
+                style="@style/MenuButtonStyle"
+                android:text="ИСТОРИЯ ГАДАНИЙ"
+                 />
+
+            <Button
+                android:id="@+id/btnProfile"
+                style="@style/MenuButtonStyle"
+                android:text="МОИ ДАННЫЕ"
+                android:layout_marginBottom="30dp"
+                />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

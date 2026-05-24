@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardView"
+    android:layout_width="130dp"
+    android:layout_height="220dp"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="8dp"
+    app:cardBackgroundColor="#2D1B4E"
+    android:clickable="true"
+    android:focusable="true"
+    android:stateListAnimator="@null"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Эффект свечения (тень) -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        android:alpha="0"
+        android:id="@+id/glowOverlay"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="8dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <ImageView
+            android:id="@+id/cardImage"
+            android:layout_width="100dp"
+            android:layout_height="130dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true" />
+
+        <TextView
+            android:id="@+id/cardPosition"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="10sp"
+            android:textColor="#D4AF37"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:fontFamily="@font/bender_black" />
+
+        <TextView
+            android:id="@+id/cardName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="9sp"
+            android:textColor="#F3E8FF"
+            android:textStyle="bold"
+            android:maxLines="3"
+            android:gravity="center"
+            android:ellipsize="end"
+            android:lineSpacingExtra="2dp"
+            android:fontFamily="@font/bender_black" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

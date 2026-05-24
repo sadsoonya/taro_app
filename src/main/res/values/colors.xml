@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_dark">#0D0B1A</color>
+    <color name="purple_deep">#1A1445</color>
+    <color name="purple_mid">#2D235C</color>
+    <color name="purple_soft">#4B3B8A</color>
+    <color name="gold">#C9A03D</color>
+    <color name="gold_dark">#8B6914</color>
+    <color name="gold_light">#E8D5A3</color>
+    <color name="white_mystic">#F0EDF2</color>
+    <color name="glass_bg">#1A1445CC</color>
+</resources>

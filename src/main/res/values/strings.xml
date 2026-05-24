@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Шёпот Таро</string>
+    <string name="ask_question">Задай вопрос...</string>
+    <string name="draw_cards">Вытянуть карту</string>
+    <string name="history">История</string>
+    <string name="tap_hint">👇 Нажми на колоду, чтобы вытянуть карты 👇</string>
+    <string name="greeting">✨ Добро пожаловать, путница! ✨</string>
+    <string name="prediction_title">✨ ПРЕДСКАЗАНИЕ ✨</string>
+    <string name="save_history">📖 СОХРАНИТЬ В ИСТОРИЮ</string>
+    <string name="new_question">🔮 НОВЫЙ ВОПРОС</string>
+    <string name="daily_card">🌟 НОВАЯ КАРТА ДНЯ! 🌟</string>
+    <string name="daily_card_viewed">📅 КАРТА ДНЯ (уже смотрела)</string>
+    <string name="profile">👤 МОИ ДАННЫЕ</string>
+    <string name="draw_button">🔮 ВЫТЯНУТЬ КАРТУ 🔮</string>
+    <string name="spread_1">🔮 1 карта</string>
+    <string name="spread_3">🕯️ 3 карты</string>
+    <string name="spread_celtic">🌀 Кельтский крест</string>
+</resources>

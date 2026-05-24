@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Нажатие -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="50dp"/>
+
+            <gradient
+                android:startColor="#6A35D4"
+                android:endColor="#2A145C"
+                android:angle="270"/>
+
+            <stroke
+                android:width="2dp"
+                android:color="#B8A0FF"/>
+        </shape>
+    </item>
+
+    <!-- Обычное состояние -->
+    <item android:drawable="@drawable/menu_button_normal"/>
+
+</selector>

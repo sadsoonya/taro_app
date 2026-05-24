@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mystical_bg_image"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/starAnimationBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:lottie_rawRes="@raw/stars"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:alpha="0.3" />
+
+    <!-- Контейнер для звёздного дождя -->
+    <FrameLayout
+        android:id="@+id/particleContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:focusable="false" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <TextView
+                android:id="@+id/questionDisplay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="..."
+                android:textSize="18sp"
+                android:textColor="#F5E6B8"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="16dp"
+                android:background="#3C1A5C"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/bender_black" />
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:id="@+id/DeckContainer"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <ImageView
+                    android:id="@+id/deckImageView"
+                    android:layout_width="120dp"
+                    android:layout_height="170dp"
+                    android:src="@drawable/card_back"
+                    android:scaleType="fitCenter"
+                    android:elevation="8dp" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tapHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👇 Нажми на колоду, чтобы вытянуть карты 👇"
+                android:textSize="12sp"
+                android:textColor="#D4AF37"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/bender_black" />
+
+            <LinearLayout
+                android:id="@+id/threeCardsLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginBottom="20dp"
+                android:padding="20dp"
+                android:visibility="visible"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:clipChildren="false"
+                    android:layout_marginBottom="16dp">
+
+                    <FrameLayout
+                        android:id="@+id/card1Container"
+                        android:layout_width="140dp"
+                        android:layout_height="230dp"
+                        android:layout_margin="12dp"
+                        android:visibility="gone"
+                        android:clipChildren="false"
+                        android:clipToPadding="false" />
+
+                    <FrameLayout
+                        android:id="@+id/card2Container"
+                        android:layout_width="140dp"
+                        android:layout_height="230dp"
+                        android:layout_margin="12dp"
+                        android:visibility="gone"
+                        android:clipChildren="false"
+                        android:clipToPadding="false" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:clipChildren="false">
+
+                    <FrameLayout
+                        android:id="@+id/card3Container"
+                        android:layout_width="140dp"
+                        android:layout_height="230dp"
+                        android:layout_margin="12dp"
+                        android:visibility="gone"
+                        android:clipChildren="false"
+                        android:clipToPadding="false" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/celticLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:visibility="gone"
+                android:padding="8dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+                    <FrameLayout android:id="@+id/pos5Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+                    <FrameLayout android:id="@+id/pos3Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                    <FrameLayout android:id="@+id/pos1Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                    <FrameLayout android:id="@+id/pos2Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                    <FrameLayout android:id="@+id/pos4Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+                    <FrameLayout android:id="@+id/pos6Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+                    <FrameLayout android:id="@+id/pos7Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                    <FrameLayout android:id="@+id/pos8Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+                    <FrameLayout android:id="@+id/pos9Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                    <FrameLayout android:id="@+id/pos10Container" android:layout_width="80dp" android:layout_height="115dp" android:layout_margin="4dp" android:visibility="gone" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✨ ПРЕДСКАЗАНИЕ ✨"
+                android:textSize="18sp"
+                android:textColor="#D4AF37"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"
+                android:fontFamily="@font/bender_black" />
+
+            <TextView
+                android:id="@+id/predictionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="..."
+                android:textSize="15sp"
+                android:textColor="#F3E8FF"
+                android:lineSpacingExtra="8dp"
+                android:padding="20dp"
+                android:background="#3C1A5C"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/bender_black" />
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:visibility="gone"
+                android:indeterminateTint="#D4AF37" />
+
+            <Button
+                android:id="@+id/saveButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="📖 СОХРАНИТЬ В ИСТОРИЮ"
+                android:background="@drawable/btn_glow"
+                android:textColor="#F3E8FF"
+                android:textSize="14sp"
+                android:fontFamily="@font/bender_black"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/backButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="🔮 НОВЫЙ ВОПРОС"
+                android:background="@drawable/btn_glow"
+                android:textColor="#F3E8FF"
+                android:textSize="14sp"
+                android:fontFamily="@font/bender_black" />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

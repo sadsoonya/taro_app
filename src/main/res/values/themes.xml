@@ -1,0 +1,23 @@
+<resources>
+    <style name="Theme.TarotWhisper" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_soft</item>
+        <item name="colorPrimaryVariant">@color/purple_deep</item>
+        <item name="colorOnPrimary">@color/white_mystic</item>
+        <item name="android:windowBackground">@color/purple_dark</item>
+        <item name="android:statusBarColor">@color/purple_dark</item>
+        <item name="android:navigationBarColor">@color/purple_dark</item>
+        <item name="materialAlertDialogTheme">@style/AlertDialogTheme</item>
+
+        <!-- ГЛОБАЛЬНЫЙ ШРИФТ Bender Black -->
+        <item name="android:fontFamily">@font/bender_black</item>
+        <item name="android:typeface">serif</item>
+    </style>
+
+    <style name="AlertDialogTheme" parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">@color/purple_dark</item>
+        <item name="android:textColorPrimary">@color/white_mystic</item>
+        <item name="android:background">@color/purple_deep</item>
+        <item name="android:fontFamily">@font/bender_black</item>
+    </style>
+</resources>
